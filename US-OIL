@@ -1,0 +1,51 @@
+# US-OIL Coin Tracker Website Requirements Document
+
+## 1. Application Overview
+
+### 1.1 Application Name
+US-OIL Coin Tracker
+
+### 1.2 Application Description
+A cryptocurrency tracking website for the US-OIL coin, providing real-time price information, price charts, and direct trading access via base.app platform.
+
+## 2. Core Features
+
+### 2.1 Coin Information Display
+- Display coin name: US-OIL
+- Show current price in USDC
+- Display price change percentage
+- Show trading volume
+- Display market cap
+- Present wallet address: 0x8110ca1d4a3dd666195367be35e45e00fa2dacf1
+
+### 2.2 Price Chart
+- Interactive price chart with multiple time intervals
+- Time interval options: 5m, 1h, 4h, 1d
+- Default view: 1h interval
+- Chart displays price fluctuations over selected time period
+
+### 2.3 Trading Link
+- Direct trading button linking to: https://base.app/content/EkUKQwoVbmV0d29ya3MvYmFzZS1tYWlubmV0EioweDlmMmY0YWUzNTZjMTdhMWU3YWIwYWMzZjRjNzBhN2FlY2ZkMjRmM2U
+- Button labeled as base.app with external link icon
+
+### 2.4 Visual Elements
+- Use Screenshot_2026-03-01-03-02-50-945_com.dualspacepro.multispace.jpg as the primary design reference for layout and styling
+- Display ChatGPT Image Feb 1, 2026, 08_53_56 PM.png as a profile avatar or branding element
+- Coin logo/icon display
+- Tagline: 1coin Can Change Your Life
+- Vision statement: 1 VISION Â· 1 MISSION Â· 1 CHANCE Â· 1 OPPORTUNITY Â· 1 DREAM
+
+## 3. Page Structure
+
+### 3.1 Main Tracking Page
+- Header with coin name and branding
+- Hero section with coin visual and tagline
+- Price information card showing current price and percentage change
+- Interactive price chart with time interval selector
+- Trading link button
+- Wallet address display
+
+## 4. Reference Files
+
+1. Design Reference: Screenshot_2026-03-01-03-02-50-945_com.dualspacepro.multispace.jpg
+2. Profile/Branding Image: ChatGPT Image Feb 1, 2026, 08_53_56 PM.png
